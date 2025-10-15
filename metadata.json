@@ -1,0 +1,5 @@
+{
+  "name": "Master Journeys Pokédex",
+  "description": "An interactive Pokédex and battle arena for Pokémon trainers. Explore detailed information about Pokémon and simulate battles with AI-generated narratives.",
+  "requestFramePermissions": []
+}
