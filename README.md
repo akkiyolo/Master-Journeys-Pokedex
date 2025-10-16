@@ -1,20 +1,5 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+## Mater-journeys pokdex
 
-# Run and deploy your AI Studio app
+<img width="1024" height="535" alt="image" src="https://github.com/user-attachments/assets/4bceeecf-0a57-4c5c-bacb-4f14bf112050" />
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/drive/1Xsw58ezK4TMhFKVVDoSoUAB0NAwlyKwg
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Deployed here : https://master-journeys-pokedex.vercel.app/
